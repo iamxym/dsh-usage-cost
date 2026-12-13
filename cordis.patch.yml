@@ -1,0 +1,7 @@
+# Inserts the usage-cost host plugin: it registers the `usageCost` session
+# projection (whole-session spend plus a per-Turn breakdown) priced from the
+# published DeepSeek list rates. The browser half renders it and the account
+# balance.
+- insert:
+    - id: dsh-usage-cost
+      name: '@local/dsh-usage-cost'

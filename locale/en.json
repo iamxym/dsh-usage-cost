@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Usage & balance",
+    "description": "Shows the account balance at the sidebar foot and the estimated session and per-turn spend below the session title and each answer."
+  }
+}
